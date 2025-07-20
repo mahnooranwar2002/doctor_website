@@ -1,0 +1,57 @@
+﻿
+@model doctorWeb.Models.MainModel;
+@if (TempData["msg"] != null)
+{
+
+    <div class="alert alert-success" role="alert">
+        @TempData["msg"]
+    </div>
+}
+<section class="section appoinment">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 ">
+                <div class="appoinment-content">
+                    <img src="~/images/about/img-3.jpg" alt="" class="img-fluid">
+                    <div class="emergency">
+                        <h2 class="text-lg"><i class="icofont-phone-circle text-lg"></i>+23 345 67980</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-10 ">
+                <div class="appoinment-wrap mt-5 mt-lg-0">
+                    <h2 class="mb-2 title-color">Book appoinment</h2>
+                    <p class="mb-4">Mollitia dicta commodi est recusandae iste, natus eum asperiores corrupti qui velit . Iste dolorum atque similique praesentium soluta.</p>
+                    <form id="#" class="appoinment-form" method="post" action="#">
+                        <input type="hidden" name="id" value="@Model.User_data.id" />
+                        <input type="hidden" name="confirm_password" value="@Model.User_data.confirm_password" />
+                        <input type="hidden" name="status" value="@Model.User_data.status" />
+                      
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="form-group">
+                                    <input name="name" value="@Model.User_data.name" id="date" type="text" class="form-control" placeholder="dd/mm/yyyy">
+                                </div>
+                            </div>
+                           </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="form-group">
+                                    <input name="email" readonly value="@Model.User_data.email" id="date" type="text" class="form-control" placeholder="dd/mm/yyyy">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <div class="form-group">
+                                    <input name="password" value="@Model.User_data.password" id="date" type="text" class="form-control" placeholder="dd/mm/yyyy">
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-main btn-round-full" type="submit">Make Appoinment <i class="icofont-simple-right ml-2  "></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,99 @@
+﻿@model doctorWeb.Models.MainModel;
+@{
+    Layout = "../Shared/_AdminPanelLayout.cshtml";
+}
+<style>
+    .card-header {
+        background-color: #223a66;
+    }
+
+    .btn1 {
+        background-color: #223a66;
+    }
+
+        .btn1:hover {
+            background-color: #e12454;
+        }
+
+    .input-group-append .btn {
+        border-radius: 0 0.25rem 0.25rem 0;
+        background-color: #223a66;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .modal-header {
+        background-color: #223a66;
+    }
+
+    .input-group-append .btn:hover {
+        background-color: #e12454;
+    }
+</style>
+<div class="modal-content w-75 m-5  ">
+    <div class="modal-header px-3 py-4">
+        <h5 class="modal-title" id="addPassengerModalLabel">Update Medicine</h5>
+
+    </div>
+    <div class="modal-body">
+        <form method="post"  enctype="multipart/form-data">
+
+            <input type="hidden" name="id"  value=" @Model.pharmacy_Data.id" />
+            <input type="hidden" name="batch_number" value=" @Model.pharmacy_Data.batch_number" />
+            <div class="form-group">
+                <label for="name">Medicine Name</label>
+                <input name="MedicineName" value="@Model.pharmacy_Data.MedicineName" type="text" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+
+            <div class="form-group">
+                <label for="name">Generic Name</label>
+                <input name="GenericName" value="@Model.pharmacy_Data.GenericName" type="text" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+            <div class="form-group">
+                <label for="name">Units</label>
+                <input name="Units" type="number" value="@Model.pharmacy_Data.Units" class="form-control" id="name" required placeholder="Enter name">
+
+            </div>
+            <div class="form-group">
+                <label for="name">Status</label>
+                <select class="form-control" name="status">
+                    <option value="1">In Stock</option>
+                    
+                    <option value=0>Out of stock</option>
+
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="name">Form</label>
+                <input name="Form" type="text" value="@Model.pharmacy_Data.Form" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+            <div class="form-group">
+                <label for="name">Quantity</label>
+                <input name="Quantity" type="text" value="@Model.pharmacy_Data.Quantity" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+
+
+            <div class="form-group">
+                <label for="name">Price</label>
+                <input name="price" value="@Model.pharmacy_Data.price" type="text" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+
+            <div class="form-group">
+                <label for="name">Strength</label>
+                <input name="Strength" value="@Model.pharmacy_Data.Strength" type="text" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+
+            <div class="form-group">
+                <label for="name">Indication</label>
+                <input name="Indication" value="@Model.pharmacy_Data.Indication" type="text" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+
+            <div class="form-group">
+                <label for="name">ExpirationDate</label>
+                <input name="ExpirationDate" value="@Model.pharmacy_Data.ExpirationDate" type="date" class="form-control" id="name" required placeholder="Enter name">
+            </div>
+            <button type="submit" class="btn btn1 btn-block w-100">update Medicine</button>
+        </form>
+    </div>
+</div>
+    

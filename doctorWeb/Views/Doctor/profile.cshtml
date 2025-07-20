@@ -1,0 +1,87 @@
+﻿@model doctorWeb.Models.MainModel;
+@{
+    Layout = "../Shared/_doctorLayouts.cshtml";
+}
+
+  <!-- Add Pass Modal -->
+
+      
+        <div class="modal-content w-75 m-5">
+            <div class="modal-header px-3 py-4">
+                <h5 class="modal-title" id="addPassengerModalLabel">Update Profile</h5>
+
+            </div>
+  <div class="text-center mt-2">
+    <img src="~/doctorsimg/@Model.doctors_data.pic" asp-append-version="true" id="circle" />
+    </div>
+            <div class="modal-body">
+                
+                <form method="post" enctype="multipart/form-data">
+            <input type="hidden" name="Id" value="@Model.doctors_data.Id" />
+            <input type="hidden" name="status" value="@Model.doctors_data.status" />
+            <input type="hidden" name="departId" value="@Model.doctors_data.departId" />
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input name="Name" type="text" value="@Model.doctors_data.Name" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Email</label>
+                <input name="email" type="email" value="@Model.doctors_data.email" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+                    <div class="form-group">
+                    
+                        <div class="form-group">
+                            <label for="name">Image</label>
+                    <input name="pic" type="file" value="@Model.doctors_data.pic" class="form-control" id="name" required placeholder="Enter name">
+                        </div>
+                    </div>
+                
+
+                    <div class="form-group">
+                        <label for="name">Password</label>
+                <input name="password" type="text" value="@Model.doctors_data.password" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+
+
+                    <button type="submit" class="btn btn1 btn-block w-100">Update Profile</button>
+                </form>
+            </div>
+        </div>
+   
+<style>
+    .card-header {
+        background-color: #223a66;
+    }
+
+    .btn1 {
+        background-color: #223a66;
+    }
+
+        .btn1:hover {
+            background-color: #e12454;
+        }
+
+    .input-group-append .btn {
+        border-radius: 0 0.25rem 0.25rem 0;
+        background-color: #223a66;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .modal-header {
+        background-color: #223a66;
+    }
+
+    .input-group-append .btn:hover {
+        background-color: #e12454;
+    }
+
+    #circle {
+        width: 250px;
+        height: 250px;
+    
+        border-radius: 50%
+    }
+</style>

@@ -1,0 +1,135 @@
+﻿ @model doctorWeb.Models.MainModel;
+@{
+    Layout = "../Shared/_doctorLayouts.cshtml";
+}
+<style>
+    #viewAppointments {
+        display: flex;
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        & .right-wrapper
+
+    {
+        width: 50%;
+        padding: 20px;
+    }
+
+    & .left-wrapper {
+        width: 50%;
+        padding: 20px;
+    }
+
+    }
+</style>
+
+<div class="container-fluid ">
+    <div class="main-content">
+
+        <h1>Appointments Details</h1>
+        <div id="viewAppointments">
+            <div class="right-wrapper">
+                <div class="card ">
+                    <div class="card-body">
+                        <h3 class="text-center">Patient Details</h3>
+                        <h5>Patient Name : <b>@Model.appointment_Data.name</b></h5>
+                        <h5>Email : <b>@Model.appointment_Data.email</b></h5>
+                        <h5>Phone : <b>@Model.appointment_Data.phone</b></h5>
+                        <h5>Date : <b>@Model.appointment_Data.date</b></h5>
+                        <h5>Status : <b>@Model.appointment_Data.status</b></h5>
+
+                        <h5>Time : <b>@Model.appointment_Data.time</b></h5>
+                        <h5>Message:</h5>
+                        <p>@Model.appointment_Data.massage</p>
+                        <hr />
+                  
+                    </div>
+                </div>
+            </div>
+            <div class="left-wrapper">
+                <div class="card ">
+                    <div class="card-body">
+                        <h3 class="text-center">Medicine Details</h3>
+                      <div class="text-end">
+                            <a href="@Url.Action("add_Medi","doctor",new {user_id=Model.appointment_Data.user_id})" class="btn btn-primary">Add medicine </a>
+                      </div>
+                        @if (TempData["msg"] != null)
+                        {
+                            <h4 class="text-center">@TempData["msg"]</h4>
+                        }
+
+
+                        else
+                        {
+
+                            @foreach (var med in Model.medicineDosage_Details)
+                            {
+                                <div class="mycard ">
+                                    <div class="right">
+                                        <h4>Medicine : @med.medicine_name</h4>
+                                    </div>
+                                    <div class="left"> Dosage : <h5>@med.dosage</h5></div>
+                                    
+                                </div>
+
+                            }
+
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-body">
+                <h1>Laboratory Details</h1>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .mycard {
+        display: flex;
+        border: .5px rgba(0, 0, 0, 0.2) solid;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;
+        padding: 10px;
+        gap: 20px;
+        margin-top: 20px;
+        & .right
+
+    {
+        width: 50%;
+    }
+
+    & .left {
+        width: 50%;
+    }
+    .card-header {
+        background-color: #223a66;
+    }
+
+    .btn1 {
+        background-color: #223a66;
+    }
+
+        .btn1:hover {
+            background-color: #e12454;
+        }
+
+    .input-group-append .btn {
+        border-radius: 0 0.25rem 0.25rem 0;
+        background-color: #223a66;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .modal-header {
+        background-color: #223a66;
+    }
+
+    .input-group-append .btn:hover {
+        background-color: #e12454;
+    }
+</style>

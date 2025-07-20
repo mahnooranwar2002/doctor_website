@@ -1,0 +1,180 @@
+﻿@model doctorWeb.Models.MainModel;
+@{
+    Layout = "../Shared/_AdminPanelLayout.cshtml";
+}
+
+<div class="container-fluid ">
+    @if (TempData["msg"] != null)
+    {
+        <div class="alert alert-success mt-2" role="alert">
+            @TempData["msg"]
+        </div>
+    }
+
+    <div class="main-content">
+        <h1>Medicine Management</h1>
+        <div class="card">
+            <div class="card-header">Medicine List</div>
+            <div class="card-body table-responsive">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <div class="input-group" style="flex: 1;">
+                        <input type="text" class="form-control" id="searchPassenger" placeholder="Search for passengers...">
+                        <div class="input-group-append">
+                            <button class="btn btn-outline" type="button">Search</button>
+                        </div>
+                    </div>
+                    <button class="btn btn1  ml-3" data-toggle="modal" data-target="#addPassengerModal">Add Medicine</button>
+                </div>
+
+                <table class="table table-striped ">
+                    <thead>
+                        <tr>
+                            <th>Batch Number</th>
+                            <th> Medicine Nmae</th>
+                            <th>Generic Name</th>
+                            <th>Price</th>
+                            <th>Expire date</th>
+                            <th>Status</th>
+
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                        @foreach (var data in Model.pharmacy_Details)
+                        {
+
+
+                            <tr>
+                                <td>@data.batch_number</td>
+                                <td>@data.MedicineName</td>
+                                <td>@data.GenericName</td>
+                                <td>@data.price</td>
+                                <td>@data.ExpirationDate</td>
+                                <td>
+                                    @if (data.status == 1)
+                                    {
+                                        <span>In stock</span>
+                                    }
+                                    else
+                                    {
+                                        <span>Out of stock</span>
+                                    }
+                                </td>
+                                <td>
+
+                                    <a href="@Url.Action("updateMed","admin",new{id=data.id})" class="btn btn-success btn-sm">Edit</a>
+                                    <a href="@Url.Action("updateStatusMed","admin",new{id=data.id})" class="btn btn-primary btn-sm">Status</a>
+                                    <a href="@Url.Action("delmed","admin",new{id=data.id})" class="btn btn-danger btn-sm">Delete</a>
+                                </td>
+                            </tr>
+
+                        }
+                    </tbody>
+                </table>
+            </div>
+            @if (TempData["error"] != null)
+            {
+                <h5 class="text-center"> @TempData["error"]</h5>
+            }
+        </div>
+    </div>
+</div>   <!-- Add Pass Modal -->
+<div class="modal fade" id="addPassengerModal" tabindex="-1" aria-labelledby="addPassengerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="addPassengerModalLabel">Add New Medicine</h5>
+
+            </div>
+            <div class="modal-body">
+                <form method="post" asp-action="add_med" asp-controller="Admin" enctype="multipart/form-data">
+
+                    <div class="form-group">
+                        <label for="name">Medicine Name</label>
+                        <input name="MedicineName" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Generic Name</label>
+                        <input name="GenericName" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+                    <div class="form-group">
+                    <label for="name">Units</label>
+                     <input name="Units" type="number" class="form-control" id="name" required placeholder="Enter name">
+                
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Status</label>
+                        <select class="form-control" name="status">
+                            <option hidden>Select a Status</option>
+                            <option value=1>Activate</option>
+                            <option value=0>Deactivate</option>
+
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Form</label>
+                        <input name="Form" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name"></label>
+                        <input name="Quantity" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Price</label>
+                        <input name="price" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Strength</label>
+                        <input name="Strength" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Indication</label>
+                        <input name="Indication" type="text" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">ExpirationDate</label>
+                        <input name="ExpirationDate" type="date" class="form-control" id="name" required placeholder="Enter name">
+                    </div>
+                    <button type="submit" class="btn btn1 btn-block w-100">Add Medicine</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+    .card-header {
+        background-color: #223a66;
+    }
+
+    .btn1 {
+        background-color: #223a66;
+    }
+
+        .btn1:hover {
+            background-color: #e12454;
+        }
+
+    .input-group-append .btn {
+        border-radius: 0 0.25rem 0.25rem 0;
+        background-color: #223a66;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .modal-header {
+        background-color: #223a66;
+    }
+
+    .input-group-append .btn:hover {
+        background-color: #e12454;
+    }
+</style>

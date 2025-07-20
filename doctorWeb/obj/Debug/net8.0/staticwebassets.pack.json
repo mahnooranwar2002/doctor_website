@@ -1,0 +1,725 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\doctorWeb.bundle.scp.css",
+      "PackagePath": "staticwebassets\\doctorWeb.tl4vlrno3l.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\css\\maps\\style.css.map",
+      "PackagePath": "staticwebassets\\css\\maps\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\css\\style - Copy.css",
+      "PackagePath": "staticwebassets\\css\\style - Copy.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\dashboard_style.css",
+      "PackagePath": "staticwebassets\\dashboard_style.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\2987.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\2987.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\3912.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\3912.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\45857086.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\45857086.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\5159.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\5159.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\6193.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\6193.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\8008.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\8008.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\9781608877300-150x234.jpg",
+      "PackagePath": "staticwebassets\\doctorsimg\\9781608877300-150x234.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\doctorsimg\\orig.png",
+      "PackagePath": "staticwebassets\\doctorsimg\\orig.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\05.png",
+      "PackagePath": "staticwebassets\\images\\about\\05.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\1.png",
+      "PackagePath": "staticwebassets\\images\\about\\1.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\2.png",
+      "PackagePath": "staticwebassets\\images\\about\\2.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\3.png",
+      "PackagePath": "staticwebassets\\images\\about\\3.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\4.png",
+      "PackagePath": "staticwebassets\\images\\about\\4.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\5.png",
+      "PackagePath": "staticwebassets\\images\\about\\5.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\6.png",
+      "PackagePath": "staticwebassets\\images\\about\\6.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\about-1.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\about-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\about-2.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\about-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\about-3.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\about-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\about-4.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\about-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\img-1.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\img-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\img-2.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\img-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\img-3.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\img-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\about\\sign.png",
+      "PackagePath": "staticwebassets\\images\\about\\sign.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\bg\\22.jpg",
+      "PackagePath": "staticwebassets\\images\\bg\\22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\bg\\banner.jpg",
+      "PackagePath": "staticwebassets\\images\\bg\\banner.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\bg\\bg-2.jpg",
+      "PackagePath": "staticwebassets\\images\\bg\\bg-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\bg\\bg-4.jpg",
+      "PackagePath": "staticwebassets\\images\\bg\\bg-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\bg\\slider-bg-1.jpg",
+      "PackagePath": "staticwebassets\\images\\bg\\slider-bg-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-1.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-2.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-4.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-6.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-7.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\blog-8.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\blog-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\testimonial1.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\testimonial1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\blog\\testimonial2.jpg",
+      "PackagePath": "staticwebassets\\images\\blog\\testimonial2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\bg-1.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\bg-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-1.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-2.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-3.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-4.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-6.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\service\\service-8.jpg",
+      "PackagePath": "staticwebassets\\images\\service\\service-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\1.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\2.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\3.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\4.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\test-thumb1.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\test-thumb1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\test-thumb2.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\test-thumb2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\test-thumb3.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\test-thumb3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\images\\team\\test-thumb4.jpg",
+      "PackagePath": "staticwebassets\\images\\team\\test-thumb4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\js\\contact.js",
+      "PackagePath": "staticwebassets\\js\\contact.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\js\\script.js",
+      "PackagePath": "staticwebassets\\js\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\plugins\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\plugins\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\plugins\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\bootstrap\\js\\popper.js",
+      "PackagePath": "staticwebassets\\plugins\\bootstrap\\js\\popper.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\counterup\\jquery.counterup.min.js",
+      "PackagePath": "staticwebassets\\plugins\\counterup\\jquery.counterup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\counterup\\jquery.easing.js",
+      "PackagePath": "staticwebassets\\plugins\\counterup\\jquery.easing.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\counterup\\jquery.waypoints.min.js",
+      "PackagePath": "staticwebassets\\plugins\\counterup\\jquery.waypoints.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\google-map\\map.js",
+      "PackagePath": "staticwebassets\\plugins\\google-map\\map.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\demo.html",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\demo.html"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\fonts\\icofont.eot",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\fonts\\icofont.eot"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\fonts\\icofont.ttf",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\fonts\\icofont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\fonts\\icofont.woff",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\fonts\\icofont.woff"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\fonts\\icofont.woff2",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\fonts\\icofont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\icofont.css",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\icofont.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\icofont\\icofont.min.css",
+      "PackagePath": "staticwebassets\\plugins\\icofont\\icofont.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\jquery\\jquery.js",
+      "PackagePath": "staticwebassets\\plugins\\jquery\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\shuffle\\shuffle.min.js",
+      "PackagePath": "staticwebassets\\plugins\\shuffle\\shuffle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\config.rb",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\config.rb"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\fonts\\slick.eot"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\fonts\\slick.svg"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\fonts\\slick.woff"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick-theme.css",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick-theme.less",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick-theme.less"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick-theme.scss",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick-theme.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick.css",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick.js",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick.less",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick.less"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick.min.js",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\plugins\\slick-carousel\\slick\\slick.scss",
+      "PackagePath": "staticwebassets\\plugins\\slick-carousel\\slick\\slick.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_color.scss",
+      "PackagePath": "staticwebassets\\scss\\_color.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_common.scss",
+      "PackagePath": "staticwebassets\\scss\\_common.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_media-query.scss",
+      "PackagePath": "staticwebassets\\scss\\_media-query.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_typography.scss",
+      "PackagePath": "staticwebassets\\scss\\_typography.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\scss\\style.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_about.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_about.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_backgrounds.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_backgrounds.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_blog-sidebar.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_blog-sidebar.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_blog.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_blog.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_contact.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_contact.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_counter.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_counter.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_cta.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_cta.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_department.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_department.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_feature.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_feature.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_footer.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_footer.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_header.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_header.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_navigation.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_navigation.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_portfolio.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_portfolio.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_review.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_review.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_service.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_service.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_single-post.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_single-post.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_slider.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_slider.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\scss\\templates\\_team.scss",
+      "PackagePath": "staticwebassets\\scss\\templates\\_team.scss"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\style - Copy.css",
+      "PackagePath": "staticwebassets\\style - Copy.css"
+    },
+    {
+      "Id": "C:\\Users\\Mahnoor Anwar\\Desktop\\Aptech\\New folder\\doctorWeb\\doctorWeb\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.doctorWeb.props",
+      "PackagePath": "build\\doctorWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.doctorWeb.props",
+      "PackagePath": "buildMultiTargeting\\doctorWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.doctorWeb.props",
+      "PackagePath": "buildTransitive\\doctorWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.doctorWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.doctorWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

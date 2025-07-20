@@ -1,0 +1,91 @@
+﻿ @model doctorWeb.Models.MainModel;
+@{
+    Layout = "../Shared/_AdminPanelLayout.cshtml";
+}
+<style>
+    #viewAppointments {
+        display: flex;
+        margin-top: 20px;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        & .right-wrapper {
+        width: 50%;
+        padding: 20px;
+    }
+
+    & .left-wrapper {
+        width: 50%;
+        padding: 20px;
+    }
+
+    }
+</style>
+
+<div class="container-fluid ">
+            <div class="main-content">
+
+                <h1>Appointments Details</h1>
+                <div id="viewAppointments">
+                    <div class="right-wrapper">
+                        <div class="card ">
+                             <div class="card-body">
+                                <h3 class="text-center">Patient Details</h3>
+                                <h5>Patient Name : <b>@Model.appointment_Data.name</b></h5>
+                        <h5>Email : <b>@Model.appointment_Data.email</b></h5>
+                        <h5>Phone : <b>@Model.appointment_Data.phone</b></h5>
+                        <h5>Date : <b>@Model.appointment_Data.date</b></h5>
+                        <h5>Status : <b>@Model.appointment_Data.status</b></h5>
+
+                        <h5>Time : <b>@Model.appointment_Data.time</b></h5>
+                        <h5>Message:</h5>
+                           <p>@Model.appointment_Data.massage</p>
+                           <hr/>
+                        <h5>Doctor : <b>@Model.doctors_data.Name</b></h5>
+                    </div>
+                        </div>
+                    </div>
+                    <div class="left-wrapper">
+                        <div class="card ">
+                             <div class="card-body">
+                                <h3 class="text-center">Medical Details</h3>
+                                <h5>Patient Name :<b>a</b></h5>
+                             </div>
+                        </div>
+                    </div>
+            </div>
+            <div class="card">
+                <div class="card-body">
+                    <h1>Laboratory Details</h1>
+                </div>
+            </div>
+        </div>
+        </div>
+<style>
+    .card-header {
+        background-color: #223a66;
+    }
+
+    .btn1 {
+        background-color: #223a66;
+    }
+
+        .btn1:hover {
+            background-color: #e12454;
+        }
+
+    .input-group-append .btn {
+        border-radius: 0 0.25rem 0.25rem 0;
+        background-color: #223a66;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .modal-header {
+        background-color: #223a66;
+    }
+
+    .input-group-append .btn:hover {
+        background-color: #e12454;
+    }
+</style>
